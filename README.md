@@ -9,7 +9,7 @@ Everything — graphics, keyboard, timer, physics, collisions, enemies, score an
 | **Course** | EL-2003 Computer Organization and Assembly Language |
 | **Section** | BCS-3F (3rd semester) |
 | **Lab instructor** | Sir Shehzad Tanveer |
-| **Repository** | https://github.com/MuhammadFaizanAI/MarioGameUsingAssembly |
+| **Repository** |[ https://github.com/MuhammadFaizanAI/MarioGameUsingAssembly](https://github.com/MuhammadFaizanAI/COAL_Project_BCS_3F_25P-0585_25F-0757) |
 | **Language / tools** | NASM (16-bit, `-f bin`), DOSBox 0.74, VGA mode 13h (320 × 200, 256 colours) |
 
 **Contents:** [Team](#team) · [Features](#features) · [Screenshots](#screenshots) · [Controls](#controls) · [Game rules](#game-rules) · [Repository layout](#repository-layout) · [Build and run](#build-and-run) · [How it works](#how-it-works-short) · [Code flow](#code-flow-flowcharts) · [Deviations](#deviations-from-the-manual) · [Limitations](#known-limitations)
