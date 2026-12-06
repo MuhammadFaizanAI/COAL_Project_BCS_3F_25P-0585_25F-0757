@@ -35,13 +35,23 @@ Everything — graphics, keyboard, timer, physics, collisions, enemies, score an
 
 ## Screenshots
 
-### Title Screen
+Real captures of the game running in DOSBox.
 
-![Super Mario title screen](screenshots/01_title_screen.png)
+| | |
+|---|---|
+| ![Title screen with menu](screenshots/01_title_screen.png) | ![Start of the level with HUD](screenshots/02_gameplay_start.png) |
+| *Title screen with menu* | *Start of the level with HUD* |
+| ![Scrolling: pipes, Koopa shell and Goomba](screenshots/03_pipes_koopa_goomba.png) | ![Mushroom released from a block](screenshots/04_mushroom.png) |
+| *Scrolling: pipes, Koopa shell and Goomba* | *Mushroom released from a block* |
+| ![Death hop after touching an enemy](screenshots/05_death_by_enemy.png) | ![Falling into a pit](screenshots/06_death_by_pit.png) |
+| *Death hop after touching an enemy* | *Falling into a pit* |
+| ![Life-lost screen](screenshots/07_life_lost.png) | ![Flag pole touched high](screenshots/08_flag_pole_high.png) |
+| *Life-lost screen* | *Flag pole touched high* |
+| ![Flag pole touched low](screenshots/09_flag_pole_low.png) | ![Level Complete with time bonus](screenshots/10_level_complete.png) |
+| *Flag pole touched low* | *Level Complete with time bonus* |
+| ![Pause screen](screenshots/11_pause.png) | ![Game Over screen](screenshots/12_game_over.png) |
+| *Pause screen* | *Game Over screen* |
 
-### Gameplay
-
-![Super Mario gameplay showing Mario and the HUD](screenshots/02_gameplay_hud.png)
 
 ## Controls
 
