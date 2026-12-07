@@ -1,5 +1,4 @@
 ;  FILE 03_main.asm  -  start, main loop, init, video mode, palette, pixels, rectangles (Modules 1, 2)
-;  Part of mario.asm; build.bat joins all files in numbered order.
 ;  Owner: Student 1
 
 ; MODULE 1 : PROGRAM SKELETON AND MAIN LOOP
